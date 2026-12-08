@@ -8,4 +8,4 @@
 
 ### 3. Membuat Sistem Manajemen Inventori Barang Sederhana
 
-### 4. Membuat Interface yang Digunakan untuk Template bagi Bentuk-Bentuk Bangun Ruang 
+### 4. Membuat Interface yang Digunakan untuk Template bagi Bentuk-Bentuk Bangun Ruang
